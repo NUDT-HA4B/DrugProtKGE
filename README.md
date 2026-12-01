@@ -1,4 +1,3 @@
-# Pairwise Triple Similarity Scores for Drug-Protein Interaction Embedding
 This repository contains the data and code to support the experiments found in "DrugProtKGE: Weakly Supervised Knowledge Graph Embedding for Highly-Effective Drug-Protein Interaction Representation".
 
 
